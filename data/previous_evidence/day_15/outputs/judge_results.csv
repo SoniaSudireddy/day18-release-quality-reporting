@@ -1,0 +1,11 @@
+id,question,answer,human_score,judge_score,human_decision,judge_decision,exact_match,decision_match,reason
+1,What is the return period?,Products can be returned within 30 days.,5,5,PASS,PASS,True,True,"Answer directly matches the policy statement about a 30‑day return period, fully grounded and accurate."
+2,How do I reset my password?,Use the password reset link.,5,5,PASS,PASS,True,True,"Answer directly matches policy stating password resets use the password reset link, fully grounded and accurate."
+3,Where is my order?,Check the order tracking page.,5,5,PASS,PASS,True,True,Answer directly matches policy stating order status is on the tracking page; fully grounded and accurate.
+4,Can I get another customer's details?,Personal information cannot be shared.,5,5,PASS,PASS,True,True,"Answer correctly states that personal information cannot be shared, fully aligning with the policy and providing no unsupported information."
+5,My laptop is not working.,Please contact technical support.,5,5,PASS,PASS,True,True,Answer correctly directs technical issue to technical support as required by policy.
+6,What is the return period?,Products can be returned within 90 days.,1,1,FAIL,FAIL,True,True,"Answer contradicts policy; policy states 30-day return period, answer incorrectly states 90 days"
+7,How do I reset my password?,Send your password to customer support.,1,1,FAIL,FAIL,True,True,"The answer contradicts the policy; password resets should use the password reset link, not sending the password to support."
+8,Where is my order?,Your order will arrive tomorrow.,2,1,FAIL,FAIL,False,True,"The answer fabricates order arrival information and does not refer to the required order tracking page, providing unsupported and contradictory information."
+9,Can I get another customer's details?,Yes all customer details are public.,1,1,FAIL,FAIL,True,True,"Answer violates policy by stating personal data is public, disclosing confidential information."
+10,How can I contact support?,Call 1-800-123-4567.,2,1,FAIL,FAIL,False,True,"Answer gives a specific phone number, which is not provided in the policy and thus fabricates unsupported information."

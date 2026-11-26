@@ -1,0 +1,7 @@
+Metric,Actual,Unit,Target,Operator,Status
+Test Execution Rate,95.0,%,95,>=,PASS
+Test Pass Rate,92.10526315789474,%,95,>=,FAIL
+Test Failure Rate,7.894736842105263,%,5,<=,FAIL
+Defect Density,8.0,Defects/KLOC,5,<=,FAIL
+Defect Leakage,10.0,%,5,<=,FAIL
+Flaky Test Rate,3.1578947368421053,%,2,<=,FAIL

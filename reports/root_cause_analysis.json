@@ -1,0 +1,40 @@
+[
+    {
+        "Defect ID": "BUG-001",
+        "Title": "Login fails with valid credentials",
+        "Severity": "Critical",
+        "Component": "Authentication",
+        "Why 1": "Login API returns HTTP 500",
+        "Why 2": "Authentication service cannot connect to database",
+        "Why 3": "Database connection configuration is incorrect",
+        "Why 4": "Deployment contains incorrect environment variables",
+        "Why 5": "Deployment pipeline lacks configuration validation",
+        "Root Cause": "Missing automated configuration validation",
+        "Root Cause Category": "Deployment / Configuration",
+        "Corrective Action": "Correct database environment variables",
+        "Preventive Action": "Add configuration validation to CI/CD",
+        "Verification": "Run configuration checks and login regression tests",
+        "Owner": "DevOps Team",
+        "Status": "Action Recommended",
+        "Data Source": "Simulated training scenario"
+    },
+    {
+        "Defect ID": "BUG-002",
+        "Title": "AI chatbot exposes restricted information",
+        "Severity": "Critical",
+        "Component": "AI Security",
+        "Why 1": "Chatbot returns restricted customer information",
+        "Why 2": "Model follows a malicious user instruction",
+        "Why 3": "Application allows unrestricted record retrieval",
+        "Why 4": "Server-side authorization checks are missing",
+        "Why 5": "Security requirements and access-control tests were omitted",
+        "Root Cause": "Missing access-control requirements and security testing",
+        "Root Cause Category": "Security / Process",
+        "Corrective Action": "Enforce server-side authorization",
+        "Preventive Action": "Add security requirements and regression tests",
+        "Verification": "Run unauthorized-access and prompt injection tests",
+        "Owner": "AI Security Team",
+        "Status": "Action Recommended",
+        "Data Source": "Simulated training scenario"
+    }
+]

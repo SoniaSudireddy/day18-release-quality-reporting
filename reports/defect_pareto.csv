@@ -1,0 +1,7 @@
+Data Source,Classification,Category,Count
+Actual evaluation,Failed AI Criteria,RAG,3
+Actual evaluation,Failed AI Criteria,Agent,6
+Simulated,Defect Component,Authentication,1
+Simulated,Defect Component,AI Security,1
+Simulated,Root Cause,Deployment / Configuration,1
+Simulated,Root Cause,Security / Process,1

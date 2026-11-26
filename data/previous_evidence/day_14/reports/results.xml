@@ -1,0 +1,22 @@
+<testsuites id="" name="" tests="7" failures="0" skipped="0" errors="0" time="6.375856">
+<testsuite name="example.spec.ts" timestamp="2026-11-25T12:26:33.341Z" hostname="chromium" tests="2" failures="0" skipped="0" time="9.995" errors="0">
+<testcase name="has title" classname="example.spec.ts" time="5.001">
+</testcase>
+<testcase name="get started link" classname="example.spec.ts" time="4.994">
+</testcase>
+</testsuite>
+<testsuite name="flaky.spec.ts" timestamp="2026-11-25T12:26:33.341Z" hostname="chromium" tests="4" failures="0" skipped="0" time="1.362" errors="0">
+<testcase name="fixed timing test @smoke" classname="flaky.spec.ts" time="1.341">
+</testcase>
+<testcase name="fixed shared state test @smoke" classname="flaky.spec.ts" time="0.019">
+</testcase>
+<testcase name="fixed state dependent test" classname="flaky.spec.ts" time="0.001">
+</testcase>
+<testcase name="fixed data test @smoke" classname="flaky.spec.ts" time="0.001">
+</testcase>
+</testsuite>
+<testsuite name="quality-gate.spec.ts" timestamp="2026-11-25T12:26:33.341Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.278" errors="0">
+<testcase name="quality gate verification @smoke" classname="quality-gate.spec.ts" time="0.278">
+</testcase>
+</testsuite>
+</testsuites>

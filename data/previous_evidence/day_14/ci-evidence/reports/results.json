@@ -1,0 +1,421 @@
+{
+  "config": {
+    "argv": [
+      "/opt/hostedtoolcache/node/22.23.5/x64/bin/node",
+      "/home/runner/work/day14-playwright-ci/day14-playwright-ci/node_modules/.bin/playwright",
+      "test",
+      "--fail-on-flaky-tests"
+    ],
+    "configFile": "/home/runner/work/day14-playwright-ci/day14-playwright-ci/playwright.config.ts",
+    "rootDir": "/home/runner/work/day14-playwright-ci/day14-playwright-ci/tests",
+    "failOnFlakyTests": true,
+    "forbidOnly": true,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/SoniaSudireddy/day14-playwright-ci/commit/b8c4d495b147025d99ceae1c90439a40f29c1510",
+        "commitHash": "b8c4d495b147025d99ceae1c90439a40f29c1510",
+        "buildHref": "https://github.com/SoniaSudireddy/day14-playwright-ci/actions/runs/45600677496"
+      },
+      "gitCommit": {
+        "shortHash": "b8c4d49",
+        "hash": "b8c4d495b147025d99ceae1c90439a40f29c1510",
+        "subject": "Day 14 Playwright reliability and CI integration",
+        "body": "Day 14 Playwright reliability and CI integration\n",
+        "author": {
+          "name": "SoniaSudireddy",
+          "email": "YOUR_GITHUB_EMAIL",
+          "time": 1795604307000
+        },
+        "committer": {
+          "name": "SoniaSudireddy",
+          "email": "YOUR_GITHUB_EMAIL",
+          "time": 1795604468000
+        },
+        "branch": "main"
+      },
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/day14-playwright-ci/day14-playwright-ci/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SoniaSudireddy/day14-playwright-ci/commit/b8c4d495b147025d99ceae1c90439a40f29c1510",
+            "commitHash": "b8c4d495b147025d99ceae1c90439a40f29c1510",
+            "buildHref": "https://github.com/SoniaSudireddy/day14-playwright-ci/actions/runs/45600677496"
+          },
+          "gitCommit": {
+            "shortHash": "b8c4d49",
+            "hash": "b8c4d495b147025d99ceae1c90439a40f29c1510",
+            "subject": "Day 14 Playwright reliability and CI integration",
+            "body": "Day 14 Playwright reliability and CI integration\n",
+            "author": {
+              "name": "SoniaSudireddy",
+              "email": "YOUR_GITHUB_EMAIL",
+              "time": 1795604307000
+            },
+            "committer": {
+              "name": "SoniaSudireddy",
+              "email": "YOUR_GITHUB_EMAIL",
+              "time": 1795604468000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 2
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/runner/work/day14-playwright-ci/day14-playwright-ci/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/runner/work/day14-playwright-ci/day14-playwright-ci/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SoniaSudireddy/day14-playwright-ci/commit/b8c4d495b147025d99ceae1c90439a40f29c1510",
+            "commitHash": "b8c4d495b147025d99ceae1c90439a40f29c1510",
+            "buildHref": "https://github.com/SoniaSudireddy/day14-playwright-ci/actions/runs/45600677496"
+          },
+          "gitCommit": {
+            "shortHash": "b8c4d49",
+            "hash": "b8c4d495b147025d99ceae1c90439a40f29c1510",
+            "subject": "Day 14 Playwright reliability and CI integration",
+            "body": "Day 14 Playwright reliability and CI integration\n",
+            "author": {
+              "name": "SoniaSudireddy",
+              "email": "YOUR_GITHUB_EMAIL",
+              "time": 1795604307000
+            },
+            "committer": {
+              "name": "SoniaSudireddy",
+              "email": "YOUR_GITHUB_EMAIL",
+              "time": 1795604468000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 2
+        },
+        "name": "chromium",
+        "testDir": "/home/runner/work/day14-playwright-ci/day14-playwright-ci/tests",
+        "snapshotDir": "/home/runner/work/day14-playwright-ci/day14-playwright-ci/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "reports/results.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "example.spec.ts",
+      "file": "example.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "has title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1199,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-25T11:03:04.923Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a30a6eba6312f6b87ea5-b06063a3e613764d08f8",
+          "file": "example.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "get started link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1379,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-25T11:03:04.951Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a30a6eba6312f6b87ea5-274e97907a6e3638a22f",
+          "file": "example.spec.ts",
+          "line": 10,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "flaky.spec.ts",
+      "file": "flaky.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "fixed timing test @smoke",
+          "ok": true,
+          "tags": [
+            "smoke"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 971,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-25T11:03:06.540Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b862a406253815a75d4a-9209fd187437e6b8956a",
+          "file": "flaky.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "fixed shared state test @smoke",
+          "ok": true,
+          "tags": [
+            "smoke"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-25T11:03:06.683Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b862a406253815a75d4a-24e1cdd5af66eb452df8",
+          "file": "flaky.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "fixed state dependent test",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-25T11:03:06.697Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b862a406253815a75d4a-9d024d84b13383d0f4ec",
+          "file": "flaky.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "fixed data test @smoke",
+          "ok": true,
+          "tags": [
+            "smoke"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-25T11:03:06.714Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b862a406253815a75d4a-9a316c91e8360423c2ce",
+          "file": "flaky.spec.ts",
+          "line": 36,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-25T11:03:04.420Z",
+    "duration": 3142.862,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

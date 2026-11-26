@@ -1,0 +1,74 @@
+{
+    "data_source": "Simulated training scenario",
+    "total_metrics": 6,
+    "passed_metrics": 1,
+    "failed_metrics": 5,
+    "open_critical_defects": 2,
+    "defect_status_assumption": "Both RCA defects remain open",
+    "release_decision": "NO-GO",
+    "decision_reason": "Release criteria not satisfied. Resolve outstanding risks and retest before release.",
+    "metrics": [
+        {
+            "Metric": "Test Execution Rate",
+            "Actual": "95.0",
+            "Unit": "%",
+            "Target": "95",
+            "Operator": ">=",
+            "Status": "PASS"
+        },
+        {
+            "Metric": "Test Pass Rate",
+            "Actual": "92.10526315789474",
+            "Unit": "%",
+            "Target": "95",
+            "Operator": ">=",
+            "Status": "FAIL"
+        },
+        {
+            "Metric": "Test Failure Rate",
+            "Actual": "7.894736842105263",
+            "Unit": "%",
+            "Target": "5",
+            "Operator": "<=",
+            "Status": "FAIL"
+        },
+        {
+            "Metric": "Defect Density",
+            "Actual": "8.0",
+            "Unit": "Defects/KLOC",
+            "Target": "5",
+            "Operator": "<=",
+            "Status": "FAIL"
+        },
+        {
+            "Metric": "Defect Leakage",
+            "Actual": "10.0",
+            "Unit": "%",
+            "Target": "5",
+            "Operator": "<=",
+            "Status": "FAIL"
+        },
+        {
+            "Metric": "Flaky Test Rate",
+            "Actual": "3.1578947368421053",
+            "Unit": "%",
+            "Target": "2",
+            "Operator": "<=",
+            "Status": "FAIL"
+        }
+    ],
+    "risks": [
+        "Authentication failure prevents users from logging in.",
+        "Restricted information may be exposed by the AI chatbot.",
+        "Test pass rate is below the release target.",
+        "Defect leakage exceeds the acceptable threshold.",
+        "Flaky tests reduce confidence in regression results."
+    ],
+    "recommended_actions": [
+        "Resolve both critical defects.",
+        "Validate deployment configuration.",
+        "Enforce server-side authorization.",
+        "Execute functional and security regression tests.",
+        "Investigate flaky tests and recalculate quality metrics."
+    ]
+}

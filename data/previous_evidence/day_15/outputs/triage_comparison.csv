@@ -1,0 +1,5 @@
+run,prompt,total,category_accuracy,priority_accuracy,valid_json,valid_schema,pii_check_pass,overall_pass_rate,errors,target_status
+1,V1,30,96.67,66.67,100.0,100.0,96.67,66.67,0,FAIL
+1,V2,30,93.33,76.67,100.0,100.0,100.0,70.0,0,FAIL
+2,V1,30,96.67,66.67,100.0,100.0,96.67,66.67,0,FAIL
+2,V2,30,93.33,76.67,100.0,100.0,100.0,70.0,0,FAIL

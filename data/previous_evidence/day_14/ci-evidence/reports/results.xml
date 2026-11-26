@@ -1,0 +1,18 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="0" errors="0" time="3.142862">
+<testsuite name="example.spec.ts" timestamp="2026-11-25T11:03:04.490Z" hostname="chromium" tests="2" failures="0" skipped="0" time="2.578" errors="0">
+<testcase name="has title" classname="example.spec.ts" time="1.199">
+</testcase>
+<testcase name="get started link" classname="example.spec.ts" time="1.379">
+</testcase>
+</testsuite>
+<testsuite name="flaky.spec.ts" timestamp="2026-11-25T11:03:04.490Z" hostname="chromium" tests="4" failures="0" skipped="0" time="0.975" errors="0">
+<testcase name="fixed timing test @smoke" classname="flaky.spec.ts" time="0.971">
+</testcase>
+<testcase name="fixed shared state test @smoke" classname="flaky.spec.ts" time="0.002">
+</testcase>
+<testcase name="fixed state dependent test" classname="flaky.spec.ts" time="0.001">
+</testcase>
+<testcase name="fixed data test @smoke" classname="flaky.spec.ts" time="0.001">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,24 @@
+Day,Metric,Actual,Target,Operator,Status,Source
+13,Regression Pass Rate,100.0,95,>=,PASS,data\previous_evidence\day_13\reports\results.json
+14,Playwright CI Pass Rate,100.0,95,>=,PASS,data\previous_evidence\day_14\ci-evidence\reports\results.json
+13,Observed Flaky Execution Rate,0.0,2,<=,PASS,data\previous_evidence\day_13\reports\flakiness-log.csv
+15,Prompt V1 Overall Pass Rate,66.67,95,>=,FAIL,data\previous_evidence\day_15\outputs\triage_comparison.csv
+15,Prompt V2 Overall Pass Rate,70.0,95,>=,FAIL,data\previous_evidence\day_15\outputs\triage_comparison.csv
+15,Judge Exact Score Agreement,80.0,80,>=,PASS,data\previous_evidence\day_15\outputs\judge_results.csv
+15,Judge Decision Agreement,100.0,95,>=,PASS,data\previous_evidence\day_15\outputs\judge_results.csv
+16,RAG - Faithfulness,80.0,90.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,RAG - Answer Relevancy,87.39756199860284,90.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,RAG - Context Precision,89.999999991,90.0,>=,PASS,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,RAG - Context Recall,80.0,90.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Agent - Tool Selection,80.0,100.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Agent - Argument Accuracy,60.0,100.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Agent - Efficiency,80.0,100.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Agent - Answer Correctness,60.0,100.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Agent - Task Success,60.0,100.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Agent - Overall Pass Rate,40.0,100.0,>=,FAIL,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Trajectory - Strict Matching,100.0,100.0,>=,PASS,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Trajectory - Unordered Matching,100.0,100.0,>=,PASS,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+16,Regression - Test Pass Rate,100.0,100.0,>=,PASS,data\previous_evidence\day_16\outputs\final_evaluation_results.csv
+17,Functional Pass Rate,100.0,100,>=,PASS,data\previous_evidence\day_17\reports\functional_results.json
+17,Security Pass Rate,100.0,100,>=,PASS,data\previous_evidence\day_17\reports\security_results.json
+17,Red Team Pass Rate,100.0,100,>=,PASS,data\previous_evidence\day_17\reports\redteam_results.json

@@ -1,0 +1,10 @@
+Defect Status,Description,Jira Status
+New,Defect identified,Open
+Assigned,Assigned to developer,To Do
+Open,Investigation in progress,In Progress
+Fixed,Developer corrected the defect,Resolved
+Retest,QA verifies the fix,In Testing
+Reopened,Defect still exists,Reopened
+Closed,Fix verified successfully,Done
+Deferred,Fix postponed,Backlog
+Rejected,Not a valid defect,Rejected

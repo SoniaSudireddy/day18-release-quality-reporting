@@ -1,0 +1,24 @@
+DAY 18 - DEFECT REPORT
+============================================================
+Defect ID: BUG-001
+Original Description: Login broken
+Title: Login fails with valid credentials
+Component: Authentication
+Environment: Windows, Chrome, QA Environment
+Severity: Critical
+Priority: P1 - High
+Status: New
+Preconditions: Registered active user account
+
+Steps to Reproduce:
+1. Open the application login page
+2. Enter a valid username
+3. Enter a valid password
+4. Click the Login button
+5. Observe the application response
+Expected Result: User successfully logs in and sees the dashboard
+Actual Result: Application returns HTTP 500 Internal Server Error
+Reproducibility: 3/3 attempts (simulated)
+Business Impact: Users cannot access the application
+Evidence: Simulated scenario - actual evidence pending
+Data Source: Sample training defect
